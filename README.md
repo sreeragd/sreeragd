@@ -145,6 +145,12 @@ The rule behind it: **check before, change one thing, check after, and know how 
 | 🕷️ **Motto** | With great power comes great uptime |
 | 🧠 **Fun fact** | I would rather automate a boring task once than do it ten times by hand |
 
+## 🐍 My contribution snake
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/sreeragd/sreeragd/output/github-snake-dark.svg" alt="A snake eating my GitHub contribution graph" width="860"/>
+</div>
+
 ## 🤝 Let's connect
 
 I'm always happy to talk about Linux, storage, infrastructure and documentation, and to learn from people who have
