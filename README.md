@@ -8,7 +8,7 @@
 
 ## 👋 Who I am
 
-I'm **Sreerag D**, a **Jr. Linux engineer** from **Kollam, Kerala**. I like machines that stay up and documentation
+I'm **Sreerag D**, a **Jr. Linux engineer**. I like machines that stay up and documentation
 that tells the truth. My day is Linux servers, containers, storage and networks, and my habit is to turn every
 repeated fix into a script or a runbook, so the next person (usually me, at 3 a.m.) can just follow it.
 
