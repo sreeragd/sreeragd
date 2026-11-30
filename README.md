@@ -86,17 +86,21 @@ The rule behind it: **check before, change one thing, check after, and know how 
 
 </div>
 
-## 📈 Where I'm leveling up
+## 🏆 Highlights
 
-| Skill | Where I am | Next step |
-|---|---|---|
-| Linux administration | 🟢 daily use | Deeper performance tuning and troubleshooting |
-| Bash and Git | 🟢 daily use | Cleaner, safer scripts with proper checks |
-| Ceph operations | 🟢 hands-on | Understanding recovery and BlueStore internals |
-| Kubernetes / OKD | 🟡 growing | Cluster upgrades, networking and failure modes |
-| Networking | 🟡 growing | Routing, VLAN design, packet-level debugging |
-| Infrastructure as code | 🟠 starting | Describing whole systems as code, not just scripts |
-| Observability | 🟡 growing | Better alerts: fewer, clearer, earlier |
+* 📝 **Wrote a complete, safe procedure for adding and removing Ceph storage disks (OSDs):** every step with its reason and command, checked against how the real clusters are laid out.
+* 🤖 **Helped build an AI search platform:** object and person detection, vector search, queues and a small API, running in containers.
+* 🖥️ **Built features for an operations dashboard:** Go services, a React and TypeScript front end, and a container build that checks both halves.
+* ☸️ **Learned to change platforms safely:** one node at a time, with a check before, a check after and a rollback plan.
+* 🧯 **Turned fixes into runbooks:** so the next incident takes minutes to follow, not hours to rediscover.
+
+## 🔭 Now and next
+
+| ⏳ Now | 🚀 Next |
+|---|---|
+| Ceph recovery and BlueStore internals | Infrastructure as code: rebuild a whole environment from a repository |
+| OKD / Kubernetes upgrades and failure modes | Better alerting: fewer, clearer, earlier |
+| Writing runbooks as I learn | Deeper networking: routing, VLAN design, packet-level debugging |
 
 ## 🎯 Goals
 
