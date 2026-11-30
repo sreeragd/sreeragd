@@ -22,7 +22,7 @@ things safely in test, and writing down what I find.
 * 🤖 **Curious about AI.** I helped teach a system to search by sight: people, objects, even sentences.
 * 🖥️ **Dashboards and tools.** I build web tools for operations teams (Go on the back end, React and TypeScript on the front).
 * 📝 **I write things down.** Every step, with the reason for each one.
-* 🕷️ **Spider-Man fan.** With great power comes great uptime.
+* ⚡ **My motto.** With great power comes great uptime.
 
 <div align="center">
 
